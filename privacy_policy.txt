@@ -1,0 +1,78 @@
+PRIVACY POLICY FOR QR SCANNER
+Last updated: July 6, 2026
+
+This Privacy Policy explains how the QR Scanner app ("the App", "we", "us")
+handles information when you use it. QR Scanner is developed and provided by
+Adrian Donzis.
+
+1. INFORMATION WE DO NOT COLLECT
+QR Scanner does not require an account, login, or registration. We do not
+collect your name, email address, or any personal identifiers directly
+through the App.
+
+2. CAMERA ACCESS
+The App requests access to your device's camera solely to scan QR codes and
+barcodes in real time. Camera image data is processed entirely on your
+device to detect codes and is never recorded, stored, or transmitted to us
+or any third party.
+
+3. SCAN HISTORY
+Scanned code values are kept only in the App's local memory during your
+current session so you can review or copy them. This history is not saved
+permanently, is not synced to any server, and is cleared when you close the
+App.
+
+4. LINKS YOU OPEN
+If a scanned QR code contains a web link, the App gives you the option to
+open it in your device's browser. We do not track which links you choose to
+open.
+
+5. ADVERTISING
+The App displays advertisements provided by Google AdMob (Google Mobile
+Ads SDK). To deliver and measure ads, Google AdMob may collect and process
+certain information, which can include:
+  - Advertising identifiers (such as the Google Advertising ID)
+  - Device information (device model, operating system version)
+  - Approximate location (derived from IP address)
+  - App usage and interaction data related to ads (impressions, clicks)
+
+This data is collected and processed by Google in accordance with Google's
+own privacy policy, not by us directly. Learn more:
+  - Google Privacy Policy: https://policies.google.com/privacy
+  - How Google uses information from sites or apps that use its services:
+    https://policies.google.com/technologies/ads
+  - Google Ad Settings (manage ad personalization): https://adssettings.google.com
+
+6. PERMISSIONS USED
+  - Camera - required to scan codes.
+  - Internet / Network State - required to load advertisements and open
+    scanned links.
+
+The App does not request access to your contacts, location, microphone,
+storage, or any other sensitive permissions.
+
+7. CHILDREN'S PRIVACY
+QR Scanner is not directed at children under the age of 13, and we do not
+knowingly collect personal information from children. If you believe a
+child has provided us with personal information, please contact us so we
+can address it.
+
+8. DATA SHARING
+We do not sell, rent, or share any personal information with third parties,
+other than the advertising data described in Section 5, which is processed
+directly by Google as part of the AdMob service.
+
+9. DATA SECURITY
+Because scan data is processed only on your device and not transmitted to
+our servers (we do not operate any backend server for this App), there is
+no server-side storage of your scan content to secure or breach.
+
+10. CHANGES TO THIS POLICY
+We may update this Privacy Policy from time to time. Any changes will be
+posted on this page with an updated "Last updated" date.
+
+11. CONTACT US
+If you have any questions about this Privacy Policy, please contact us at:
+yourname.copyright@gmail.com
+
+QR Scanner - Developed by Adrian Donzis
